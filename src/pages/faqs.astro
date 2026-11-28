@@ -3,6 +3,10 @@ import Layout from '../layouts/Layout.astro';
 
 const faqs = [
   {
+    q: "Can I sign up for Countist right now?",
+    a: "Not right now. Countist is paused for new members. Existing members can sign in as usual, and the answers below still apply to existing accounts."
+  },
+  {
     q: "Do I have to connect my bank account?",
     a: "No. Countist never requires bank connections. You add subscriptions manually — it takes about 30 seconds per entry — and you stay in complete control of your financial data. No Plaid, no OAuth, no read access to your bank."
   },
@@ -108,11 +112,8 @@ const jsonLd = {
           <a href="/contact" data-wf--button--variant="secondary" class="button w-inline-block">
             <div class="button_text-large"><div>Contact us</div></div>
           </a>
-          <a href="https://app.countist.app" data-wf--button--variant="primary" class="button w-inline-block">
-            <div class="button_text-large"><div>Get started – $4.99/month</div></div>
-          </a>
+          <p class="text-size-regular" style="text-align:center;margin:0;">Countist is paused for new members. Existing members can sign in as usual.</p>
         </div>
-        <p class="text-size-small text-color-secondary" style="margin-top:1rem;">Cancel anytime during your trial — no charge until day 15.</p>
       </div>
     </div>
   </section>

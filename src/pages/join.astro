@@ -5,8 +5,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Start Your Free Trial — Countist",
-    "description": "Start your 14-day free trial of Countist. Track all your subscriptions, detect duplicates, and spot AI-identified price anomalies. No bank connection. No charge until day 15.",
+    "name": "Countist is paused for new members",
+    "description": "Countist is paused for new members. Existing members can sign in as usual.",
     "url": "https://countist.app/join"
   }
 ];
@@ -18,13 +18,12 @@ const features = [
   "Calendar view of all renewal dates",
   "Personalized smart tips",
   "Data export anytime",
-  "Cancel before day 15 — pay nothing",
 ];
 ---
 
 <Layout
-  title="Start Your Free Trial — Countist Subscription Tracker"
-  description="Start your 14-day free trial of Countist. Track all your subscriptions, detect duplicates, and spot AI-identified price anomalies. No bank connection. No charge until day 15."
+  title="Paused for New Members — Countist Subscription Tracker"
+  description="Countist is paused for new members. Existing members can sign in as usual."
   canonical="https://countist.app/join"
   ogImage="https://countist.app/images/og-home.png"
   jsonLd={jsonLd}
@@ -36,10 +35,10 @@ const features = [
     <div class="padding-global padding-section-large" style="padding-bottom:2rem !important;">
       <div class="w-layout-blockcontainer container-small w-container">
         <div class="section-heading max-width-large fade-in-bottom" style="text-align:center;">
-          <div class="badge" style="margin-bottom:1.25rem;"><div class="badge_text"><div>Free 14-Day Trial</div></div></div>
+          <div class="badge" style="margin-bottom:1.25rem;"><div class="badge_text"><div>Paused</div></div></div>
           <h1 class="heading-style-h1 text-align-center">Start Saving on Subscriptions</h1>
           <p class="text-size-large text-color-secondary text-align-center" style="color: var(--color--accent--400, #ff592c);">
-            No bank connection. No charge until day 15. Cancel anytime.
+            New signups are paused for now.
           </p>
         </div>
       </div>
@@ -53,16 +52,6 @@ const features = [
         <div class="join-card">
           <div class="join-card_inner">
 
-            <div class="join-card_heading">
-              <div class="plans_price">
-                <div class="heading-style-h2">$0</div>
-                <div class="text-size-regular text-color-secondary">/14 days</div>
-              </div>
-              <div class="text-size-small text-color-secondary">Then $4.99/month or $49/year — cancel before day 15 to pay nothing</div>
-            </div>
-
-            <div class="horizontal-divider"></div>
-
             <ul role="list" class="plans_features-list">
               {features.map(f => (
                 <li class="plans_list-item">
@@ -72,13 +61,7 @@ const features = [
               ))}
             </ul>
 
-            <a href="https://app.countist.app/join" data-wf--button--variant="primary" class="button w-inline-block" style="width:100%;justify-content:center;">
-              <div class="button_text-large"><div>Try free for 14 days</div></div>
-            </a>
-
-            <p class="text-size-small text-color-secondary" style="text-align:center;margin-top:0.25rem;">
-              No credit card required to start
-            </p>
+            <p class="text-size-regular" style="text-align:center;margin:0;">Countist is paused for new members. Existing members can sign in as usual.</p>
 
           </div>
         </div>

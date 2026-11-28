@@ -71,6 +71,12 @@ Railway (`railway.toml`): nixpacks builder, `buildCommand = "npx astro build"`, 
 - **Grids.** Use `minmax(0, 1fr)` where a column holds fixed-width content: the home stat cards overflowed at 768-795px with plain `1fr` (#19).
 - **Verifying a deploy.** Page `<style>` blocks ship minified in hashed `/_astro/*.css`, not in the HTML, so grepping the HTML for a CSS change never matches. Check `railway deployment list`, then the hashed file. When loading the live site in puppeteer, block GA requests.
 
+## Signups paused (2026-11-28, PR #26)
+
+Countist is frozen (runbook: Countist project doc `countist-freeze-runbook-2026-11-28.md`). No link on this site goes to `app.countist.app/join` any more: every former join button is the plain text "Countist is paused for new members. Existing members can sign in as usual." The Free Trial plan cards on `/` and `/pricing` are removed (the remaining card sits in a single centered column via an inline `grid-template-columns` on `.plans_grid`), `/join` has no price block, and `/` and `/faqs` open with a "Can I sign up for Countist right now?" FAQ. The other trial FAQs stay because they are still true for existing accounts. The header never had a join link (only Sign In); the footer CTA is in `Layout.astro`.
+
+**Reopening:** revert PR #26, and on Countist-App set `SIGNUPS_PAUSED=off` and `VITE_SIGNUPS_PAUSED=off` and redeploy (see that repo's CLAUDE.md). Don't add a waitlist or email capture here without the privacy gate first.
+
 ## CLAUDE_OS End-of-Session Handoff
 
 **Trigger:** the session ends, or Shane says "wrap up" / "log this" / "update memory".
